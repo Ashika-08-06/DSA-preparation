@@ -1,3 +1,5 @@
+# Binary Search implementation
+
 class Solution:
     def search(self, nums, target):
         left = 0
