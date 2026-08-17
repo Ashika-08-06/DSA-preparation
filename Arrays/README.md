@@ -3,4 +3,5 @@
 ## Topics
 
 - Linear Search 
-- Binary Search 
+- Binary Search
+-  Two Pointers
