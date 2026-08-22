@@ -6,4 +6,5 @@
 Maximum / Minimum Sum/ Maximum Average
 
 ### Pattern 2
-Count Valid Windows
+Count Valid Windows with threshold
+Count windows with at least 2 even numbers
