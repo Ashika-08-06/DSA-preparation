@@ -1,7 +1,9 @@
 # Sliding Window
 
-## Topics
+## Fixed Size Sliding Window
 
-- Fixed Sliding Window
-- Variable Sliding Window
-- Frequency-Based Sliding Window
+### Pattern 1
+Maximum / Minimum Sum/ Maximum Average
+
+### Pattern 2
+Count Valid Windows
