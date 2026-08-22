@@ -4,4 +4,5 @@
 
 - Linear Search 
 - Binary Search
--  Two Pointers
+- Two Pointers
+- Slidingwindow
