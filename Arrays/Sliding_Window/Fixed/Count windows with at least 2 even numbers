@@ -1,0 +1,21 @@
+even_count = 0
+
+for i in range(k):
+    if nums[i] % 2 == 0:
+        even_count += 1
+
+count = 0
+
+if even_count >= 2:
+    count += 1
+
+for i in range(k, len(nums)):
+
+    if nums[i-k] % 2 == 0:
+        even_count -= 1
+
+    if nums[i] % 2 == 0:
+        even_count += 1
+
+    if even_count >= 2:
+        count += 1
